@@ -1,8 +1,8 @@
 {
   "name": "yt-intel-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "mcpName": "io.github.binbin7418-dotcom/yt-intel-mcp",
-  "description": "YouTube transcript, comments and stats MCP server. Free remote, no key.",
+  "description": "YouTube transcript, comments and stats MCP server. Local implementation, no API key.",
   "type": "commonjs",
   "bin": { "yt-intel-mcp": "bin/yt-intel-mcp.js" },
   "files": ["bin", "README.md", "LICENSE", "server.json", "glama.json"],
