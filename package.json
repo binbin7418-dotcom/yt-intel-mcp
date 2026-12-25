@@ -1,0 +1,15 @@
+{
+  "name": "yt-intel-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.binbin7418-dotcom/yt-intel-mcp",
+  "description": "YouTube transcript, comments and stats MCP server. Free remote, no key.",
+  "type": "commonjs",
+  "bin": { "yt-intel-mcp": "bin/yt-intel-mcp.js" },
+  "files": ["bin", "README.md", "LICENSE", "server.json", "glama.json"],
+  "keywords": ["mcp", "model-context-protocol", "youtube", "transcript", "comments", "video"],
+  "license": "MIT",
+  "author": "NewKwLab",
+  "homepage": "https://newkwlab.com/yt-intel/mcp",
+  "repository": { "type": "git", "url": "git+https://github.com/binbin7418-dotcom/yt-intel-mcp.git" },
+  "engines": { "node": ">=18" }
+}
