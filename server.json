@@ -2,10 +2,10 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.binbin7418-dotcom/yt-intel-mcp",
   "title": "YT Intel",
-  "description": "YouTube transcript, comments and stats MCP server. Free remote, no key.",
-  "version": "1.0.0",
+  "description": "YouTube transcript, comments and stats MCP server. Local implementation, no API key.",
+  "version": "1.0.1",
   "websiteUrl": "https://newkwlab.com/yt-intel/mcp",
   "repository": { "url": "https://github.com/binbin7418-dotcom/yt-intel-mcp", "source": "github" },
-  "packages": [{ "registryType": "npm", "identifier": "yt-intel-mcp", "version": "1.0.0", "transport": { "type": "stdio" } }],
+  "packages": [{ "registryType": "npm", "identifier": "yt-intel-mcp", "version": "1.0.1", "transport": { "type": "stdio" } }],
   "remotes": [{ "type": "streamable-http", "url": "https://newkwlab.com/yt-intel/mcp" }]
 }
