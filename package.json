@@ -1,6 +1,6 @@
 {
   "name": "yt-intel-mcp",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "mcpName": "io.github.binbin7418-dotcom/yt-intel-mcp",
   "description": "YouTube transcript, comments and stats MCP server. Local implementation, no API key.",
   "type": "commonjs",
