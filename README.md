@@ -1,3 +1,5 @@
+> **Free Chrome Extension:** https://chromewebstore.google.com/detail/shopify-product-exporter/innpfdkhcoajoddbehlipcjjogfdhhfp · **$9 trial:** https://newkwlab.com/go/competitor-trial
+
 # yt-intel-mcp
 
 YouTube transcript, comments and stats MCP server. Local implementation, no API key.
