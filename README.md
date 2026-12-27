@@ -1,4 +1,4 @@
-> **Free Chrome Extension:** https://chromewebstore.google.com/detail/shopify-product-exporter/innpfdkhcoajoddbehlipcjjogfdhhfp · **$9 trial:** https://newkwlab.com/go/competitor-trial
+> **YouTube Transcript on Apify:** https://apify.com/bin_ai_tools/youtube-transcript
 
 # yt-intel-mcp
 
